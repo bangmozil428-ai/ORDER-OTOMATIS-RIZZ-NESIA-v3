@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRICE RIZZ NESIA 🪐</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        :root{--db:#070b1a;--dm:#0c1528;--dl:#151f3c;--na:#1e3a6d;--nb:#0099ff;--nc:#00d9ff;#fff:#fff;--sg:#8fa3c4;--ds:#4a5a7a}
+        body{font-family:'Poppins',sans-serif;min-height:100vh;background:var(--db);color:#fff;overflow-x:hidden}
+        .stars{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0}
+        .star{position:absolute;background:var(--nc);border-radius:50%;animation:twinkle var(--d) ease-in-out infinite;opacity:var(--o)}
+        @keyframes twinkle{0%,100%{opacity:var(--o);transform:scale(1)}50%{opacity:.9;transform:scale(1.4)}}
+        .nebula{position:fixed;top:0;left:0;width:100%;height:100%;background:radial-gradient(ellipse at 15% 15%,rgba(0,170,255,.06) 0%,transparent 50%),radial-gradient(ellipse at 85% 85%,rgba(0,217,255,.04) 0%,transparent 50%);pointer-events:none;z-index:0}
+        .orb{position:fixed;border-radius:50%;pointer-events:none;z-index:0}
+        .o1{width:120px;height:120px;background:linear-gradient(135deg,rgba(0,170,255,.07),rgba(0,217,255,.02));top:8%;right:8%;animation:f 18s ease-in-out infinite}
+        .o2{width:70px;height:70px;background:linear-gradient(135deg,rgba(0,217,255,.1),rgba(0,170,255,.04));bottom:20%;left:5%;animation:f 14s ease-in-out infinite reverse}
+        @keyframes f{0%,100%{transform:translate(0,0)}25%{transform:translate(12px,-18px)}50%{transform:translate(0,-30px)}75%{transform:translate(-12px,-12px)}}
+        .container{position:relative;z-index:1;max-width:540px;margin:0 auto;padding:28px 20px}
+        header{text-align:center;padding:45px 20px;background:linear-gradient(180deg,rgba(0,170,255,.08) 0%,transparent 100%);border-radius:0 0 55px 55px;margin:-28px -20px 35px -20px;border-bottom:1px solid rgba(0,170,255,.08)}
+        .logo{font-family:'Orbitron',sans-serif;font-size:1.85em;font-weight:800;background:linear-gradient(90deg,var(--nc),#fff,var(--nc));background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:s 3s linear infinite;letter-spacing:1.5px}
+        @keyframes s{to{background-position:200% center}}
+        .tag{color:var(--sg);margin-top:12px;font-size:.82em;letter-spacing:2.5px;text-transform:uppercase}
+        .card{background:linear-gradient(145deg,rgba(13,21,41,.98),rgba(8,12,26,.99));border-radius:26px;padding:28px;margin-bottom:24px;border:1px solid rgba(0,170,255,.1);box-shadow:0 25px 70px rgba(0,0,0,.5)}
+        .ct{font-family:'Orbitron',sans-serif;font-size:.92em;color:var(--nc);margin-bottom:22px;font-weight:600;display:flex;align-items:center;gap:12px;letter-spacing:1.5px}
+        .ct::before{content:'◆';font-size:.65em}
+        .pl{display:flex;flex-direction:column;gap:10px}
+        .pi{position:relative}
+        .pi input{display:none}
+        .pi label{display:flex;justify-content:space-between;align-items:center;padding:17px 22px;background:linear-gradient(135deg,rgba(0,170,255,.04) 0%,rgba(20,31,61,.55) 100%);border:1.5px solid rgba(0,170,255,.08);border-radius:18px;cursor:pointer;transition:all .35s}
+        .pi label:hover{border-color:rgba(0,217,255,.45);transform:translateX(6px)}
+        .pi input:checked+label{background:linear-gradient(135deg,rgba(0,170,255,.2) 0%,rgba(0,170,255,.05) 100%);border-color:var(--nc);box-shadow:0 0 30px rgba(0,170,255,.2)}
+        .pn{font-family:'Orbitron',sans-serif;font-size:.98em;font-weight:600;letter-spacing:.5px}
+        .pd{font-size:.78em;color:var(--sg);margin-left:8px}
+        .pp{font-family:'Orbitron',sans-serif;font-size:.95em;font-weight:700;color:var(--nc)}
+        .pg{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+        .po{position:relative}
+        .po input{display:none}
+        .po label{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:20px 14px;background:rgba(20,31,61,.65);border:1.5px solid rgba(0,170,255,.08);border-radius:18px;cursor:pointer;transition:all .35s;font-family:'Orbitron',sans-serif;font-size:.82em;font-weight:500}
+        .po label:hover{border-color:rgba(0,217,255,.5);transform:translateY(-4px)}
+        .po input:checked+label{background:linear-gradient(135deg,rgba(0,170,255,.2) 0%,rgba(0,170,255,.06) 100%);border-color:var(--nc);box-shadow:0 10px 30px rgba(0,170,255,.25)}
+        .pico{font-size:1.7em}
+        .ob{display:flex;align-items:center;justify-content:center;gap:14px;width:100%;padding:20px;background:linear-gradient(135deg,var(--nb),#0070b5);border:none;border-radius:18px;color:#fff;font-family:'Orbitron',sans-serif;font-size:1em;font-weight:700;cursor:pointer;transition:all .35s;margin-top:12px;letter-spacing:2.5px;text-transform:uppercase;box-shadow:0 12px 40px rgba(0,170,255,.4)}
+        .ob:hover{transform:translateY(-4px);box-shadow:0 18px 50px rgba(0,170,255,.55)}
+        .contact{text-align:center;padding:22px;margin-top:28px}
+        .contact p{color:var(--ds);font-size:.82em}
+        .contact a{color:var(--nc);text-decoration:none;font-family:'Orbitron',sans-serif;font-weight:500}
+        footer{text-align:center;padding:35px 20px;color:var(--ds);font-size:.72em;letter-spacing:1.5px}
+        footer span{color:var(--nc)}
+        .rocket{position:fixed;right:18%;font-size:30px;animation:rf 15s linear infinite;z-index:0;opacity:.7}
+        @keyframes rf{0%{transform:translateY(100vh)rotate(45deg);opacity:0}10%{opacity:.7}90%{opacity:.7}100%{transform:translateY(-100px)rotate(45deg);opacity:0}}
+        @media(max-width:490px){.logo{font-size:1.45em}.container{padding:20px 15px}.card{padding:22px}}
+    </style>
+</head>
+<body>
+<div class="stars" id="stars"></div>
+<div class="nebula"></div>
+<div class="orb o1"></div>
+<div class="orb o2"></div>
+<div class="rocket">🚀</div>
+<div class="container">
+<header>
+<div class="logo">🪐 PRICE RIZZ NESIA 🪐</div>
+<div class="tag">Layanan Terpercaya & Profesional</div>
+</header>
+<div class="card">
+<div class="ct">DAFTAR LAYANAN</div>
+<div class="pl">
+<div class="pi"><input type="radio" id="p1" name="p" value="JASTEB 5K" data-d="100 RESS"><label for="p1"><div><span class="pn">JASTEB 5K</span><span class="pd">= 100 RESS</span></div><span class="pp">5K</span></label></div>
+<div class="pi"><input type="radio" id="p2" name="p" value="JASTEB 10K" data-d="200 RESS"><label for="p2"><div><span class="pn">JASTEB 10K</span><span class="pd">= 200 RESS</span></div><span class="pp">10K</span></label></div>
+<div class="pi"><input type="radio" id="p3" name="p" value="JASTEB 15K" data-d="300 RESS"><label for="p3"><div><span class="pn">JASTEB 15K</span><span class="pd">= 300 RESS</span></div><span class="pp">15K</span></label></div>
+<div class="pi"><input type="radio" id="p4" name="p" value="JASTEB 20K" data-d="400 RESS"><label for="p4"><div><span class="pn">JASTEB 20K</span><span class="pd">= 400 RESS</span></div><span class="pp">20K</span></label></div>
+<div class="pi"><input type="radio" id="p5" name="p" value="JASTEB 25K" data-d="500 RESS"><label for="p5"><div><span class="pn">JASTEB 25K</span><span class="pd">= 500 RESS</span></div><span class="pp">25K</span></label></div>
+<div class="pi"><input type="radio" id="p6" name="p" value="NOKOS INDO" data-d="Nomor Kosong"><label for="p6"><div><span class="pn">NOKOS INDO</span></div><span class="pp">5K</span></label></div>
+<div class="pi"><input type="radio" id="p7" name="p" value="BOT JAGA GB" data-d="Bot Jaga GB"><label for="p7"><div><span class="pn">BOT JAGA GB</span></div><span class="pp">15K</span></label></div>
+<div class="pi"><input type="radio" id="p8" name="p" value="PANEL JASTEB" data-d="Panel Jasteb"><label for="p8"><div><span class="pn">PANEL JASTEB</span></div><span class="pp">15K</span></label></div>
+<div class="pi"><input type="radio" id="p9" name="p" value="MARGA JASTEB" data-d="Marga Jasteb"><label for="p9"><div><span class="pn">MARGA JASTEB</span></div><span class="pp">35K</span></label></div>
+<div class="pi"><input type="radio" id="p10" name="p" value="MURID WEB P" data-d="Murid Web P"><label for="p10"><div><span class="pn">MURID WEB P</span></div><span class="pp">10K</span></label></div>
+</div>
+</div>
+<div class="card">
+<div class="ct">METODE PEMBAYARAN</div>
+<div class="pg">
+<div class="po"><input type="checkbox" id="dana" name="pay" value="DANA"><label for="dana"><span class="pico">💙</span><span>DANA</span></label></div>
+<div class="po"><input type="checkbox" id="gopay" name="pay" value="GOPAY"><label for="gopay"><span class="pico">🟢</span><span>GOPAY</span></label></div>
+<div class="po"><input type="checkbox" id="shopee" name="pay" value="SHOPEE PAY"><label for="shopee"><span class="pico">🟠</span><span>SHOPEE PAY</span></label></div>
+<div class="po"><input type="checkbox" id="qris" name="pay" value="QRIS"><label for="qris"><span class="pico">💳</span><span>QRIS</span></label></div>
+</div>
+</div>
+<button class="ob" onclick="order()">🚀 ORDER SEKARANG</button>
+<div class="contact"><p>📱 Hubungi: <a href="https://wa.me/6282162086944">+6282-1620-8694-4</a></p></div>
+<footer><span>🪐</span> PRICE RIZZ NESIA <span>🪐</span></footer>
+</div>
+<script>
+function cs(){for(let i=0;i<80;i++){let s=document.createElement('div');s.className='star';s.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;width:${Math.random()*2+1}px;height:${Math.random()*2+1}px;--d:${Math.random()*2+2}s;--o:${Math.random()*.5+.3}`;document.getElementById('stars').appendChild(s)}}cs();
+function order(){let p=document.querySelector('input[name="p"]:checked');let p2=document.querySelectorAll('input[name="pay"]:checked');if(!p){alert('Pilih produk!');return}if(p2.length===0){alert('Pilih pembayaran!');return}let pl='';p2.forEach((x,i)=>{pl+=x.value;if(i<p2.length-1)pl+=', '});let msg=`*PESANAN PRICE RIZZ NESIA 🪐*\n\n📦 *Produk:* ${p.value}\n📝 *Detail:* ${p.dataset.d}\n💰 *Pembayaran:* ${pl}\n─────────────────\n✅ Mohon dicek!`;window.open(`https://wa.me/6282162086944?text=${encodeURIComponent(msg)}`,'_blank')}
+</script>
+</body>
+</html>
